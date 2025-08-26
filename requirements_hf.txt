@@ -1,0 +1,27 @@
+# Hugging Face Dataset Integration Requirements
+# Core dependencies for converting RL datasets to HF format
+
+# Hugging Face datasets library
+datasets>=2.14.0
+
+# Image processing
+Pillow>=9.0.0
+
+# Data handling
+numpy>=1.21.0
+h5py>=3.7.0
+
+# Optional: OpenCV for image compression/decompression
+opencv-python>=4.5.0
+
+# Optional: Audio processing (for future extensions)
+librosa>=0.9.0
+
+# Development and testing
+pytest>=6.0.0
+black>=22.0.0
+flake8>=4.0.0
+
+# Documentation
+sphinx>=4.0.0
+sphinx-rtd-theme>=1.0.0

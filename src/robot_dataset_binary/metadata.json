@@ -1,0 +1,29 @@
+{
+  "dataset_info": {
+    "name": "demo_task_dataset",
+    "version": "1.0",
+    "created_at": 1756146134.125358,
+    "task_type": "demo_task",
+    "format": "HDF5"
+  },
+  "statistics": {
+    "total_episodes": 1,
+    "valid_episodes": 0,
+    "failed_episodes": 1,
+    "total_duration": 0
+  },
+  "data_format": {
+    "observations": {
+      "joint_positions": "float32 array (frames, joints)",
+      "joint_velocities": "float32 array (frames, joints)",
+      "gripper_position": "float32 array (frames, 1)",
+      "wrench_force": "float32 array (frames, 3)",
+      "wrench_torque": "float32 array (frames, 3)"
+    },
+    "actions": {
+      "joint_targets": "float32 array (frames, joints)",
+      "gripper_command": "float32 array (frames, 1)",
+      "action_type": "string array (frames)"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "task_name": "robot_manipulation",
+  "episode_duration": 100,
+  "modalities": [
+    "joint_states",
+    "wrench",
+    "gripper"
+  ],
+  "frequency_hz": 30,
+  "timestamp": 1756145568.425295
+}
